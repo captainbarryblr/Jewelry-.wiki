@@ -1,0 +1,13 @@
+  Marriage is the most important moment in life. The wedding diamond ring plays the role of soul tie in the married life of the new couple. Therefore, it is even more important when choosing a wedding diamond ring. So how to choose a wedding diamond ring is better? Following introduce the selection method of wedding diamond birthstone ring[[visit here](https://www.getnamenecklace.com/)].
+
+  The first step in choosing a wedding diamond ring is to determine how much you can afford. The rules that are commonly used here are based on your economic situation. Of course, ladies sometimes have some special requirements, and you have to make another plan for this.
+
+  Before buying, it is best to know relevant information on the Internet or relatives and friends in advance, so that you will not lose your way when you buy. If your friends have expert knowledge in this area, you may wish to have a deeper understanding. 
+
+  Buying such products as diamonds must be compared to different brands, because the styles and techniques of each family are different. It is better to read more and understand that there is nothing wrong with it. It is best to buy such products in a quality store, so that after-sales service also has better protection.
+
+  Diamonds can be determined by reference to the diamond 4C standard, ie carat, clarity, color, cut, what size to buy, and what quality diamonds are completely determined by the size of your first step budget. In addition, the shape of the diamond has a round shape, a princess square, an oval shape, a heart shape, and a pear shape. If you want to give it to someone, you must know the type of her preference in advance, or choose the most common circle, for most For people, the circle is a very good choice. Then, you need to decide what materials to use to make the setting, platinum, 18K gold or something else. These choices will be influenced by your budget, which is why we have to determine the budget in advance.
+
+  What we usually call 4c refers to the carat, clarity, color and cut of the diamond. Although many people know it, it is necessary to ask the multi-guide buyer during the purchase process.
+
+  Choose a wedding diamond custom name ring[[click](https://www.getnamenecklace.com/)], please remember that in the future life, the wedding diamond ring needs to be matched with the marriage ring. Therefore, the style of the wedding diamond ring should not be too different from the style of the wedding ring, there must be similar places between them.
